@@ -112,4 +112,4 @@ The 17:18 witnesses precede the query, whereas the 17:01 witness pool includes a
 
 Saed Alqaraleh and A. H. Abdul Hafez. *Descriptor, alignment or stored experience? Engineering decisions for visual localisation of fleet vehicles on fixed routes.* Research software and reproducibility evidence, version 1.0.0.
 
-Citation metadata is supplied in [CITATION.cff](CITATION.cff). See [rights notice](LICENSE) and [dataset provenance](docs/DATA.md) for the separate terms applying to software and third-party material.
+Citation metadata is supplied in [CITATION.cff](CITATION.cff). The authors' original research software is available under the [MIT License](LICENSE). See [dataset provenance](docs/DATA.md) for the separate terms applying to third-party material.

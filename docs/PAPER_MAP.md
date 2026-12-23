@@ -16,4 +16,6 @@ The labels correspond to *Descriptor, alignment or stored experience? Engineerin
 | Qualitative reporting cases; fig:trustex | evidence/qualitative/P35_cases.csv, image_manifest.csv, P35_R*.csv | Exact frame inventory and selection metadata; imagery not supplied |
 | Decision guide; tab:guide | extraction timing, retention summaries, matched-position control, Industrial verification | Distinct measurement scopes; storage estimated from components and two bytes/component |
 
+**Decision-guide timing provenance (Table 9).** The recommended-store matching times of 6.3 s (MegaLoc) and 3.8 s (MixVPR) are the recorded first-drive-only December measurements, not April-anchor timings. The HOG and ResNet-101 entries describe their respective two-drive policies. These measurement scopes are distinct from the mean matching times over replay drives 4–12.
+
 Paths refer to the original file names. All source-member fingerprints are in SOURCE_PROVENANCE.csv.
