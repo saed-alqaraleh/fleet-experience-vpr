@@ -23,7 +23,7 @@ Official pretrained encoders are used without task-specific fine-tuning. Obtain 
 - [Torchvision ResNet](https://pytorch.org/vision/stable/models/resnet.html)
 - [scikit-image HOG](https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.hog)
 
-No pretrained weights are bundled. Descriptor arrays are not redistributed. The authors' research software rights are separate from third-party components; the root rights notice does not relicense upstream code or data. Original model-source licensing and checkpoint terms apply at the provider.
+No pretrained weights are bundled. Descriptor arrays are not redistributed. The authors' original research software is licensed under MIT; this license does not relicense upstream code, models or data. Original model-source licensing and checkpoint terms apply at the provider.
 
 ## Publication assets
 
