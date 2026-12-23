@@ -1,0 +1,40 @@
+{
+  "F": 2,
+  "K": 30,
+  "a": 1,
+  "coverage10": 1.0,
+  "coverage25": 1.0,
+  "eta": 0.1,
+  "factor": 3,
+  "h": "inf",
+  "k_coarse": 100,
+  "lam": 0.5,
+  "main_rows": 12,
+  "methods": [
+    "single-frame",
+    "single-frame + prior",
+    "forward-only path search",
+    "min-cut ours"
+  ],
+  "overlap": 50,
+  "precision_threshold": 0.99,
+  "previous_screen_bytes": 85844209469,
+  "prior_band": 300,
+  "query": "boreas-2024-12-23-17-18",
+  "raw_images_saved": false,
+  "reference": "boreas-2024-12-05-14-12",
+  "selected_unique_bytes": 55688108351,
+  "spread_scale_m": 25,
+  "status": "PASS",
+  "threshold": 0.9,
+  "trust_rows": 3,
+  "weak_queries": [
+    "boreas-2024-12-23-17-18"
+  ],
+  "window": 300,
+  "witness_pool": [
+    "boreas-2024-12-23-16-27",
+    "boreas-2024-12-23-16-44",
+    "boreas-2024-12-23-17-01"
+  ]
+}

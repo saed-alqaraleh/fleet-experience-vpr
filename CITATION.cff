@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research software or its experimental evidence, please cite the associated study."
+title: "Descriptor, alignment or stored experience? Engineering decisions for visual localisation of fleet vehicles on fixed routes"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Alqaraleh
+    given-names: Saed
+    affiliation: Mutah University
+  - family-names: Abdul Hafez
+    given-names: A. H.
+    affiliation: King Faisal University
+keywords:
+  - visual localisation
+  - visual place recognition
+  - fleet vehicles
+  - route knowledge base
+  - experience retention
+  - witness verification

@@ -1,0 +1,23 @@
+{
+  "algorithm": "P3.2b fixed protocol v1",
+  "arrays": {
+    "boreas-2024-12-05-14-12": "1aebb9256573a7a569056f91605d0474875df82934c36db18434630d837f8a8e",
+    "boreas-2024-12-23-16-27": "999f9cb697ae45a29da9dc7214909cfbaa62af04c4d5ee4b8eeb44f942373917",
+    "boreas-2024-12-23-16-44": "d5fdb191b3a8101dd12e1d7f92ac8d62473e083d3f5ae095ea285f5db5bfeb50",
+    "boreas-2024-12-23-17-01": "29ee0e18955b8831d8cb143c3739c1507cab2d8c1d39e0efaf289d9a6a70da96",
+    "boreas-2024-12-23-17-18": "a45c4d95088af30d520a9dd1ca72131b5bb4a6b89ee569c9aa9032d16a7ffc7e"
+  },
+  "bonn_sha256": "e5464d27973a1349388621dda14e5e8959781f141021b80b6e91a8cdfeb20424",
+  "descriptor": "hog",
+  "manifest": "9626e3fb84f99ee13ed87da16797eb42426b3edfdc81be8130e9798417526348",
+  "query": "boreas-2024-12-23-17-01",
+  "source_hashes": {
+    "mfvl/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mfvl/baselines.py": "07df07aa15bc4060b5a2de545657fbc7faeb27bc5d4582bf7557849d3ce6a765",
+    "mfvl/confidence.py": "f21be9b4eca7410fd25f3957cf7c4874b2971d8e0e43eef11bb231c062ddeec7",
+    "mfvl/descriptors.py": "255bcda1531ee74d6101d560af08b81325e65327bf8d9d846c2480b9d3872b51",
+    "mfvl/evaluate.py": "60bb00832dd93d0d868e986873e97657d1da193f944588529ae24256f83df0c7",
+    "mfvl/maxflow_linker.py": "be84e88c368564b36979009277b41c9fc50683e56f7fda8c1693d5f00c45848f",
+    "mfvl/synthetic.py": "50c1c04f54e00e6d1065431d04e657e82a2afd1febd7069174046a1411cedbec"
+  }
+}

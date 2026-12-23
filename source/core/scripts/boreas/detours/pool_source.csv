@@ -1,0 +1,13 @@
+sequence,date,condition,tags,route,duration_s,original_frames,sampled_frames,retained_frames,crop_rows,status
+boreas-2021-04-08-12-44,2021-04-08,reference,"Sun, Loop",Glen Shields,919.407128,9195,4598,4081,500,existing
+boreas-2021-09-14-20-00,2021-09-14,night,"Night, Loop",Glen Shields,975.858193,9723,4874,4224,500,existing
+boreas-2021-04-29-15-55,2021-04-29,rain,"Overcast, Rain, Loop",Glen Shields,1071.806997,10719,5360,4243,500,existing
+boreas-2021-01-26-11-22,2021-01-26,snow,"Overcast, Snow, Snowing, Loop",Glen Shields,1412.804839,14129,7065,5511,500,existing
+boreas-2021-10-15-12-35,2021-10-15,seasonal,"Clouds, Loop",Glen Shields,990.808061,9909,4955,4253,500,existing
+boreas-2021-06-17-17-52,2021-06-17,reference_2,"Sun, Loop",Glen Shields,1234.810371,12349,6175,4349,500,existing
+boreas-2021-09-02-11-42,2021-09-02,reference_3,"Sun, Loop",Glen Shields,1033.508596,10293,5159,4330,500,existing
+boreas-2021-04-15-18-55,2021-04-15,night_proxy_evening,"Clouds, Construction, Loop",Glen Shields,978.905383,9787,4894,4203,500,new
+boreas-2021-11-23-14-27,2021-11-23,dusk_proxy_low_sun,"Sun, Clouds, Loop",Glen Shields,1029.206034,10273,5141,4145,500,new
+boreas-2020-12-18-13-44,2020-12-18,snow_2,"Sun, Snow, Loop",Glen Shields,996.404335,9965,4983,4297,500,new
+boreas-2021-08-05-13-34,2021-08-05,summer,"Sun, Clouds, Loop",Glen Shields,1119.109733,11192,5596,4212,500,new
+boreas-2021-11-14-09-47,2021-11-14,overcast,"Overcast, Loop",Glen Shields,1025.107241,10245,5123,4534,500,new

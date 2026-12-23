@@ -1,0 +1,30 @@
+{
+  "batch": 8,
+  "chunk": 128,
+  "crop_bottom_rows": 500,
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "manifest_sha256": "9626e3fb84f99ee13ed87da16797eb42426b3edfdc81be8130e9798417526348",
+  "model": {
+    "device": "cuda",
+    "dimension": 4096,
+    "git_commit": "4043915cef24818003ece1a8112bc8a24e69abe0",
+    "input_resolution": [
+      320,
+      320
+    ],
+    "preprocessing": "RGB; bicubic resize; ToTensor; ImageNet Normalize; official output",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "weights_sha256": "97528606773e9920e93ca4d211daeabf1c7312480f38b45379ee5551a1b4dd24"
+  },
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "pca_sha256": "558f7f58a781b7c9fe2cb699fcc0936809a10f7db9d737f57c830a7ed177e64f",
+  "python": "3.13.16",
+  "skimage": "0.25.2",
+  "storage": "float16",
+  "tf32": false,
+  "threads": 2,
+  "torchvision": "0.29.1+cu130"
+}

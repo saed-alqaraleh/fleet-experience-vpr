@@ -1,0 +1,8 @@
+query,reference,route,condition,n_frames,coverage25,megaloc_single_acc25
+boreas-2024-12-23-16-27,boreas-2024-12-05-14-12,Industrial,"Doppler Radar, FMCW Lidar, Overcast, Snow, Snowing, Loop, Benchmark",3227,1.0,0.9972110319181903
+boreas-2024-12-23-16-44,boreas-2024-12-05-14-12,Industrial,"Doppler Radar, FMCW Lidar, Dusk, Overcast, Snow, Snowing, Loop, Benchmark",3328,1.0,0.9921875
+boreas-2024-12-23-17-01,boreas-2024-12-05-14-12,Industrial,"Doppler Radar, FMCW Lidar, Night, Snow, Snowing, Loop",3615,1.0,0.9344398340248963
+boreas-2024-12-23-17-18,boreas-2024-12-05-14-12,Industrial,"Doppler Radar, FMCW Lidar, Night, Snow, Snowing, Loop",3864,1.0,0.8669772256728778
+boreas-2024-12-03-12-54,boreas-2021-04-08-12-44,Glen Shields,"Doppler Radar, FMCW Lidar, Sun, Clouds, Loop, Benchmark",4168,1.0,1.0
+boreas-2025-02-15-17-19,boreas-2021-04-08-12-44,Glen Shields,"Doppler Radar, Snow, Snowing, Overcast, Loop, Benchmark",5112,1.0,0.9996087636932708
+boreas-2021-09-14-20-00,boreas-2021-04-08-12-44,Glen Shields,"Night, Loop",4224,1.0,0.9026988636363636

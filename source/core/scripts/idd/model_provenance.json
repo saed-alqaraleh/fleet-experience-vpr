@@ -1,0 +1,22 @@
+{
+  "batch": 8,
+  "cuda": "13.0",
+  "device": "cuda",
+  "dimension": 8448,
+  "git_commit": "5fe0dd697c4a70ba3e23607f6716ab3c606b16db",
+  "gpu": "Tesla T4",
+  "hubconf_sha256": "f8de43dffa70853e9da7cceb3310cccecdad56d6b14b29a98529d29bf9b30efd",
+  "model_source_sha256": "e3a66ae823abbbbc5e7975c649419a33036400eaa9fa5a955dd97eaa37f46c75",
+  "precision": "float32 inference; float16 stored",
+  "preprocessing": "RGB; crop; ToTensor; ImageNet Normalize; antialiased Resize(322,322); L2 normalize",
+  "python": "3.13.16",
+  "resolution": [
+    322,
+    322
+  ],
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "weights_repo": "gberton/MegaLoc",
+  "weights_revision": "a0f34722c4297ff787e022433799250180860af7",
+  "weights_sha256": "d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8"
+}

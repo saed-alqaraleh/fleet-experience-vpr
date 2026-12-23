@@ -1,0 +1,17 @@
+{
+  "README.md": "cb32b1f7afcb6a69aeaa2dc4d67f64cebfd0830068d45bd20afc4bb78aac5671",
+  "input_manifest.json": "2f109705ed11e6d11e42a133e64eb0fa50d16e08011bb5188f48da60d01e97fd",
+  "mfvl/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mfvl/baselines.py": "07df07aa15bc4060b5a2de545657fbc7faeb27bc5d4582bf7557849d3ce6a765",
+  "mfvl/confidence.py": "f21be9b4eca7410fd25f3957cf7c4874b2971d8e0e43eef11bb231c062ddeec7",
+  "mfvl/descriptors.py": "255bcda1531ee74d6101d560af08b81325e65327bf8d9d846c2480b9d3872b51",
+  "mfvl/evaluate.py": "60bb00832dd93d0d868e986873e97657d1da193f944588529ae24256f83df0c7",
+  "mfvl/maxflow_linker.py": "be84e88c368564b36979009277b41c9fc50683e56f7fda8c1693d5f00c45848f",
+  "mfvl/synthetic.py": "50c1c04f54e00e6d1065431d04e657e82a2afd1febd7069174046a1411cedbec",
+  "mfvl_updated.zip": "2f646f0817d700cbaeeb4f0c90ebca4a1b90c9385f15dab9222fd8278ee1b7d1",
+  "pool_source.csv": "3af0b9316a192d29869ca08b8e5ea20a833236faa2fc314dca8cdc8ea3dbe53a",
+  "requirements.txt": "6460ecc7738d5c98f3a504efb595cdcfea6abbc4f6bd496da87906243e968fde",
+  "scripts/maintenance_helpers.py": "f02b59a1d4afc8349a7c45cc59433ab0d7cf75956e0b5d1204b04a932994cb5b",
+  "scripts/run_maintenance.py": "c043167542a82f0a2bb5d7f76c4a2876136c4b8d9c48f189e6665174817f5a31",
+  "scripts/segment_frontier.py": "d3d4cd4d59553aa75ec687618fced33daf9575d5a50dd4cd53b220928bebe403"
+}

@@ -1,0 +1,21 @@
+{
+  "README.md": "28d27fe2e671a3f12517c3ccfadba41649cd5042a748b37355ac16ba20d9d9dc",
+  "requirements.txt": "6460ecc7738d5c98f3a504efb595cdcfea6abbc4f6bd496da87906243e968fde",
+  "input_manifest.json": "6ce81a4737ea679c00b184bb42b8e36cab8f4e5e20ddf6f1e526eb017303fb2d",
+  "mfvl_updated.zip": "2f646f0817d700cbaeeb4f0c90ebca4a1b90c9385f15dab9222fd8278ee1b7d1",
+  "detour_manifest.csv": "5db0b5af13bdb134c39a65147121ce643db8245d742fb9e29b50c453ec38994a",
+  "pool_source.csv": "3af0b9316a192d29869ca08b8e5ea20a833236faa2fc314dca8cdc8ea3dbe53a",
+  "mfvl/confidence.py": "f21be9b4eca7410fd25f3957cf7c4874b2971d8e0e43eef11bb231c062ddeec7",
+  "mfvl/maxflow_linker.py": "be84e88c368564b36979009277b41c9fc50683e56f7fda8c1693d5f00c45848f",
+  "mfvl/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mfvl/descriptors.py": "255bcda1531ee74d6101d560af08b81325e65327bf8d9d846c2480b9d3872b51",
+  "mfvl/evaluate.py": "60bb00832dd93d0d868e986873e97657d1da193f944588529ae24256f83df0c7",
+  "mfvl/baselines.py": "07df07aa15bc4060b5a2de545657fbc7faeb27bc5d4582bf7557849d3ce6a765",
+  "mfvl/synthetic.py": "50c1c04f54e00e6d1065431d04e657e82a2afd1febd7069174046a1411cedbec",
+  "scripts/run_selection.py": "ca90064fe23a0535cb93de57200361dbd05688db41b53f3512e4e6bb9903c135",
+  "scripts/run_boreas_original.py": "713f6875b346f136bb8e76fa5b7d302a29a896bfc2a25b861679857d2d15a81a",
+  "scripts/bonn_single.py": "e5464d27973a1349388621dda14e5e8959781f141021b80b6e91a8cdfeb20424",
+  "scripts/run_detours_v2.py": "7de1a6202e44e01e1760469ca1a066da1bac7c300c8defc3bf37a8a5ac56f276",
+  "scripts/smoke_test.py": "7bbc6a5b30c645d59ef9870b5c5b8abd2f071d92cdadc838804f147e1a6e540a",
+  "scripts/segment_frontier.py": "8c4d642e829318ae2770e6f92dc8d431e7c66dd2445ccf920ec7b2b53219413f"
+}

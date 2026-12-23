@@ -1,0 +1,10 @@
+{
+  "crop": 500,
+  "projection": "centered float32, no whitening or post-PCA normalization",
+  "resize": [
+    960,
+    540
+  ],
+  "sha256": "558f7f58a781b7c9fe2cb699fcc0936809a10f7db9d737f57c830a7ed177e64f",
+  "source": "/content/drive/MyDrive/Boreas_AutoRun/Boreas_final.zip::boreas_hog_pca.npz"
+}

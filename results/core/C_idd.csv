@@ -1,0 +1,85 @@
+descriptor,query,n_refs,method,acc10,trust10,reference,eta_ref,coverage10,acc10_all,original_method,original_R99_10
+hog,d0,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+hog,d0,1,min-cut ours,0.9808978032473734,0.9751671442215855,d1,0,1.0,0.9808978032473734,"max-flow eta=0.1, eta_ref=0",0.9675262655205349
+hog,d0,1,path search,0.958930276981853,0.9551098376313276,d2,0,1.0,0.958930276981853,forward-only path search (independent references),0.9283667621776505
+hog,d0,1,min-cut ours,0.9684813753581661,0.9656160458452722,d2,0,1.0,0.9684813753581661,"max-flow eta=0.1, eta_ref=0",0.9512893982808023
+hog,d0,2,path search,0.9742120343839542,0.9723018147086915,d1;d2,0,1.0,0.9742120343839542,forward-only path search (independent references),0.9608404966571156
+hog,d0,2,min-cut ours,0.9761222540592168,0.9742120343839542,d1;d2,0,1.0,0.9761222540592168,"max-flow eta=0.1, eta_ref=0",0.9627507163323782
+hog,d0,2,min-cut + disagreement,0.9761222540592168,0.9617956064947469,d1;d2,0,1.0,0.9761222540592168,"max-flow eta=0.1, eta_ref=0 / segmentation",0.9617956064947469
+hog,d1,1,path search,0.9930139720558883,0.9930139720558883,d0,0,0.9901185770750988,0.983201581027668,forward-only path search (independent references),0.9700598802395209
+hog,d1,1,min-cut ours,0.9920159680638723,0.9920159680638723,d0,0,0.9901185770750988,0.9822134387351779,"max-flow eta=0.1, eta_ref=0",0.9760479041916168
+hog,d1,1,path search,0.9940711462450593,0.9940711462450593,d2,0,1.0,0.9940711462450593,forward-only path search (independent references),0.9940711462450593
+hog,d1,1,min-cut ours,1.0,1.0,d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+hog,d1,2,path search,1.0,1.0,d0;d2,0,1.0,1.0,forward-only path search (independent references),1.0
+hog,d1,2,min-cut ours,1.0,1.0,d0;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+hog,d1,2,min-cut + disagreement,1.0,1.0,d0;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+hog,d2,1,path search,0.9787234042553191,0.97678916827853,d0,0,0.9828897338403042,0.9619771863117871,forward-only path search (independent references),0.9526112185686654
+hog,d2,1,min-cut ours,0.9854932301740812,0.9796905222437138,d0,0,0.9828897338403042,0.9686311787072244,"max-flow eta=0.1, eta_ref=0",0.97678916827853
+hog,d2,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+hog,d2,1,min-cut ours,1.0,1.0,d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+hog,d2,2,path search,1.0,1.0,d0;d1,0,1.0,1.0,forward-only path search (independent references),1.0
+hog,d2,2,min-cut ours,1.0,1.0,d0;d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+hog,d2,2,min-cut + disagreement,1.0,1.0,d0;d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+resnet101,d0,1,path search,0.9847182425978988,0.0,d1,0,1.0,0.9847182425978988,forward-only path search (independent references),0.021012416427889206
+resnet101,d0,1,min-cut ours,0.9608404966571156,0.11556829035339064,d1,0,1.0,0.9608404966571156,"max-flow eta=0.1, eta_ref=0",0.1451766953199618
+resnet101,d0,1,path search,1.0,1.0,d2,0,1.0,1.0,forward-only path search (independent references),1.0
+resnet101,d0,1,min-cut ours,0.9904489016236867,0.9904489016236867,d2,0,1.0,0.9904489016236867,"max-flow eta=0.1, eta_ref=0",0.9904489016236867
+resnet101,d0,2,path search,0.9961795606494747,0.9961795606494747,d1;d2,0,1.0,0.9961795606494747,forward-only path search (independent references),0.9961795606494747
+resnet101,d0,2,min-cut ours,0.9818529130850048,0.11556829035339064,d1;d2,0,1.0,0.9818529130850048,"max-flow eta=0.1, eta_ref=0",0.32855778414517667
+resnet101,d0,2,min-cut + disagreement,0.9818529130850048,0.9627507163323782,d1;d2,0,1.0,0.9818529130850048,"max-flow eta=0.1, eta_ref=0 / segmentation",0.9627507163323782
+resnet101,d1,1,path search,0.9950099800399201,0.9481037924151696,d0,0,0.9901185770750988,0.9851778656126482,forward-only path search (independent references),0.9700598802395209
+resnet101,d1,1,min-cut ours,0.9860279441117764,0.0,d0,0,0.9901185770750988,0.9762845849802372,"max-flow eta=0.1, eta_ref=0",0.21157684630738524
+resnet101,d1,1,path search,1.0,1.0,d2,0,1.0,1.0,forward-only path search (independent references),1.0
+resnet101,d1,1,min-cut ours,1.0,1.0,d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+resnet101,d1,2,path search,0.9980237154150198,0.9980237154150198,d0;d2,0,1.0,0.9980237154150198,forward-only path search (independent references),0.9980237154150198
+resnet101,d1,2,min-cut ours,0.9980237154150198,0.9980237154150198,d0;d2,0,1.0,0.9980237154150198,"max-flow eta=0.1, eta_ref=0",0.9980237154150198
+resnet101,d1,2,min-cut + disagreement,0.9980237154150198,0.9980237154150198,d0;d2,0,1.0,0.9980237154150198,"max-flow eta=0.1, eta_ref=0 / segmentation",0.9980237154150198
+resnet101,d2,1,path search,0.9990328820116054,0.9903288201160542,d0,0,0.9828897338403042,0.9819391634980988,forward-only path search (independent references),0.9574468085106383
+resnet101,d2,1,min-cut ours,0.9961315280464217,0.9874274661508704,d0,0,0.9828897338403042,0.9790874524714829,"max-flow eta=0.1, eta_ref=0",0.9574468085106383
+resnet101,d2,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+resnet101,d2,1,min-cut ours,0.9743346007604563,0.18631178707224336,d1,0,1.0,0.9743346007604563,"max-flow eta=0.1, eta_ref=0",0.3193916349809886
+resnet101,d2,2,path search,1.0,1.0,d0;d1,0,1.0,1.0,forward-only path search (independent references),1.0
+resnet101,d2,2,min-cut ours,0.9952471482889734,0.9952471482889734,d0;d1,0,1.0,0.9952471482889734,"max-flow eta=0.1, eta_ref=0",0.9952471482889734
+resnet101,d2,2,min-cut + disagreement,0.9952471482889734,0.9952471482889734,d0;d1,0,1.0,0.9952471482889734,"max-flow eta=0.1, eta_ref=0 / segmentation",0.9952471482889734
+mixvpr,d0,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d0,1,min-cut ours,1.0,1.0,d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+mixvpr,d0,1,path search,1.0,1.0,d2,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d0,1,min-cut ours,0.9952244508118434,0.9952244508118434,d2,0,1.0,0.9952244508118434,"max-flow eta=0.1, eta_ref=0",0.9952244508118434
+mixvpr,d0,2,path search,1.0,1.0,d1;d2,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d0,2,min-cut ours,1.0,1.0,d1;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+mixvpr,d0,2,min-cut + disagreement,1.0,1.0,d1;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+mixvpr,d1,1,path search,0.998003992015968,0.9920159680638723,d0,0,0.9901185770750988,0.9881422924901185,forward-only path search (independent references),0.998003992015968
+mixvpr,d1,1,min-cut ours,0.999001996007984,0.9900199600798403,d0,0,0.9901185770750988,0.9891304347826086,"max-flow eta=0.1, eta_ref=0",0.999001996007984
+mixvpr,d1,1,path search,1.0,1.0,d2,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d1,1,min-cut ours,1.0,1.0,d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+mixvpr,d1,2,path search,1.0,1.0,d0;d2,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d1,2,min-cut ours,1.0,1.0,d0;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+mixvpr,d1,2,min-cut + disagreement,1.0,1.0,d0;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+mixvpr,d2,1,path search,0.9970986460348162,0.995164410058027,d0,0,0.9828897338403042,0.9800380228136882,forward-only path search (independent references),0.995164410058027
+mixvpr,d2,1,min-cut ours,0.9980657640232108,0.9980657640232108,d0,0,0.9828897338403042,0.9809885931558935,"max-flow eta=0.1, eta_ref=0",0.9980657640232108
+mixvpr,d2,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d2,1,min-cut ours,1.0,1.0,d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+mixvpr,d2,2,path search,1.0,1.0,d0;d1,0,1.0,1.0,forward-only path search (independent references),1.0
+mixvpr,d2,2,min-cut ours,1.0,1.0,d0;d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+mixvpr,d2,2,min-cut + disagreement,1.0,1.0,d0;d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+megaloc,d0,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d0,1,min-cut ours,1.0,1.0,d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d0,1,path search,1.0,1.0,d2,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d0,1,min-cut ours,1.0,1.0,d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d0,2,path search,1.0,1.0,d1;d2,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d0,2,min-cut ours,1.0,1.0,d1;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d0,2,min-cut + disagreement,1.0,1.0,d1;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+megaloc,d1,1,path search,1.0,1.0,d0,0,0.9901185770750988,0.9901185770750988,forward-only path search (independent references),1.0
+megaloc,d1,1,min-cut ours,0.999001996007984,0.9890219560878244,d0,0,0.9901185770750988,0.9891304347826086,"max-flow eta=0.1, eta_ref=0",0.999001996007984
+megaloc,d1,1,path search,1.0,1.0,d2,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d1,1,min-cut ours,1.0,1.0,d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d1,2,path search,1.0,1.0,d0;d2,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d1,2,min-cut ours,1.0,1.0,d0;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d1,2,min-cut + disagreement,1.0,1.0,d0;d2,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
+megaloc,d2,1,path search,0.9990328820116054,0.9912959381044487,d0,0,0.9828897338403042,0.9819391634980988,forward-only path search (independent references),0.9961315280464217
+megaloc,d2,1,min-cut ours,0.9990328820116054,0.9912959381044487,d0,0,0.9828897338403042,0.9819391634980988,"max-flow eta=0.1, eta_ref=0",0.9970986460348162
+megaloc,d2,1,path search,1.0,1.0,d1,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d2,1,min-cut ours,1.0,1.0,d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d2,2,path search,1.0,1.0,d0;d1,0,1.0,1.0,forward-only path search (independent references),1.0
+megaloc,d2,2,min-cut ours,1.0,1.0,d0;d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0",1.0
+megaloc,d2,2,min-cut + disagreement,1.0,1.0,d0;d1,0,1.0,1.0,"max-flow eta=0.1, eta_ref=0 / segmentation",1.0
